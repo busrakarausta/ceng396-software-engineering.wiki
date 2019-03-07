@@ -1,6 +1,6 @@
-Welcome to the ceng396-software-engineering wiki!
+Requirements
 
-# Requirements
+
 ### Group Members Büşra KARAUSTA, Elif SOLMAZ, Merve DADAŞ
 ## Table of Contents
 * [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki#vision-statement)
