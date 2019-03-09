@@ -63,7 +63,6 @@ Discover:
 
 ## Architecture
 We are going to design this app both IOS and Android mobile devices. So we are using React-Native cross platform as  framework. 
-
 Frontend : React-Native 
 Backend  : Node.js,Express.js, Javascript
 Database : MongoDB
