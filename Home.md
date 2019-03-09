@@ -26,8 +26,8 @@ The core feature of our project is for user to organize their tasks.
 * Social Network
 * Comments and like tasks
 * Ios/Android mobile devices
-** Score Table (optional)
-** Add image their task(optional)
+* * Score Table (optional)
+* * Add image their task(optional)
 ## Domain Analysis
 ## UI Sketches 
 ## Use Cases
