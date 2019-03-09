@@ -32,4 +32,33 @@ The core feature of our project is for user to organize their tasks.
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54072249-61300300-4289-11e9-9a46-5b11220cc2ee.png)
 ## UI Sketches 
 ## Use Cases
+
+Welcome page:
+1. User choose the Login or Signup option.
+2. The user clicks on the option how wishes to continue.
+
+Signup:
+1. User's fill the name & surname, username, password, and password validation boxes.
+2. The user fills boxes completely and register to the application.
+
+Login:
+1. The user enters the application with the user name and password that the user has previously registered.
+
+Main page:
+1. The user meets a forest on the home screen. This forest is shown as a summary of the tasks that the user previously determined.
+2. The user can see in main page the tasks that has previously created, actively executed and finished. 
+3. The status of these tasks is expressed by the state of the tree in each task. The color of these trees indicates the status of the task.
+4. When the user wants to add a new task, press the Create New Task button on the screen to switch to the task addition screen.
+
+Create New Task:
+1. On this screen the user must fill in some boxes to create a task. 
+2. On this screen the user must fill in some boxes to create a task. The form that needs to be filled includes the task name, task description, the due date and time that the task considers to be completed. The user can add photos to the task and create memories if he wants to.
+
+Discover:
+1. The user can socialize on this screen.
+2. The user can connect with friends who use the application, follow common tasks with friends, follow the completed tasks of friends and like&comment the tasks completed by friends.
+
+
+
+
 ## Architecture
