@@ -32,6 +32,9 @@ The core feature of our project is for user to organize their tasks.
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54072249-61300300-4289-11e9-9a46-5b11220cc2ee.png)
 ## UI Sketches 
 ## Use Cases
+Splash Page:
+1. When the user wants to click on the application icon and open the application, the splash screen appears.
+2. On this screen, the application icon is displayed to the user while waiting for the application to be installed depending on the internet speed.
 
 Welcome page:
 1. User choose the Login or Signup option.
