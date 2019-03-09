@@ -62,7 +62,8 @@ Discover:
 2. The user can connect with friends who use the application, follow common tasks with friends, follow the completed tasks of friends and like&comment the tasks completed by friends.
 
 ## Architecture
-We are going to design this app both IOS and Android mobile devices. So we are using React-Native cross platform as  framework. 
+ We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
+
 Frontend : React-Native 
 Backend  : Node.js,Express.js, Javascript
 Database : MongoDB
