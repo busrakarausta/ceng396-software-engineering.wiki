@@ -10,6 +10,7 @@
 * [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki#use-cases)
 * [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki#architecture)
 ## Vision Statement
+### The goal of our project is for everyone to manage their neccessary tasks step by step with or without their friends and team. Users have a seed from begginning of the task and this seed become a tree at the end of the task. This process aims to control users if they missed a step while that task. 
 ## Feature List
 ## Domain Analysis
 ## UI Sketches 
