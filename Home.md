@@ -1,4 +1,3 @@
-* * 
 
 # Requirements
 ### Group Members Büşra KARAUSTA, Elif SOLMAZ, Merve DADAŞ
