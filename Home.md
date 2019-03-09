@@ -65,8 +65,10 @@ Discover:
 We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
 
 ## Frontend
-[React Native](https://facebook.github.io/react-native/)
+*[React Native](https://facebook.github.io/react-native/)
 ## Backend
-[Node.js](https://nodejs.org/en/about/),[Express.js](https://expressjs.com/), Javascript
+*[Node.js](https://nodejs.org/en/about/)
+*[Express.js](https://expressjs.com/)
+*Javascript
 ## Database
-[MongoDB](https://www.mongodb.com/)
+*[MongoDB](https://www.mongodb.com/)
