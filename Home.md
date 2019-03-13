@@ -63,6 +63,8 @@ Discover:
 ## Architecture
 We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
 
+## Design
+* Figma
 ## Frontend
 * [React Native](https://facebook.github.io/react-native/)
 ## Backend
