@@ -31,6 +31,7 @@ The user is notified by push notifications.
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 ## UI Sketches 
+![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/UI.jpeg)
 ## Use Cases
 Splash Page:
 1. When the user wants to click on the application icon and open the application, the splash screen appears.
