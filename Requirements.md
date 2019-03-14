@@ -19,7 +19,7 @@ When the project is edited or any changes are, will be show at discover page. Ea
 * Add Due Dates 
 * Add subtask under main project 
 * Add group member in project or own project
-* Scheduling<br/>
+* Scheduling <br/><br/>
   The user is notified by push notifications.
 * Calender 
 * Repeat Task(Daily, weekly, monthly, yearly)
