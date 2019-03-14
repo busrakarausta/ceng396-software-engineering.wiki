@@ -11,21 +11,21 @@
 The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. 
 ## Feature List
 The core feature of our project is for user to organize their tasks.
-* Add task 
-* Creat and according to development of task grow a tree
-* Scheduling 
-* Calender 
+* Add/Delete/Edit Project
+* Discover
+- When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. The discover page consists of the own tasks and the work of the members of the project carried out together.
+* Project Description
 * Add Due Dates 
-* Task Description
+* Add subtask under main project 
+* Add group member in project or own project
+* Scheduling
+- The user is notified by push notifications.
+* Calender 
 * Repeat Task(Daily, weekly, monthly, yearly)
 * Reminders
 * Push Notification
-* Social Media Integration
-* Social Network
-* Comments and like tasks
 * Ios/Android mobile devices
-* * Score Table (optional)
-* * Add image their task(optional)
+* Comments and like project or Subtask(Optional)
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 ## UI Sketches 
