@@ -49,20 +49,21 @@ Signup:
 Login:
 1. The user enters the application with the user name and password that the user has previously registered.
 
-Main page:
-1. The user meets a forest on the home screen. This forest is shown as a summary of the tasks that the user previously determined.
-2. The user can see in main page the tasks that has previously created, actively executed and finished. 
-3. The status of these tasks is expressed by the state of the tree in each task. The color of these trees indicates the status of the task.
-4. When the user wants to add a new task, press the Create New Task button on the screen to switch to the task addition screen.
+Discover page:
+1. When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. 
+2.The discover page consists of the own tasks and the work of the members of the project carried out together.
+3. On this screen user can follow all the in-project actions.
 
 Create New Task:
 1. On this screen the user must fill in some boxes to create a task. 
-2. On this screen the user must fill in some boxes to create a task. The form that needs to be filled includes the task name, task description, the due date and time that the task considers to be completed. The user can add photos to the task and create memories if he wants to.
+2. The form that needs to be filled includes the task name, task description, the due date and time that the task considers to be completed. The user can add photos to the task and create memories if user wants to.
+4. User can add, delete and edit new tasks in the enrolled project.
 
-Discover:
-1. The user can socialize on this screen.
-2. The user can connect with friends who use the application, follow common tasks with friends, follow the completed tasks of friends and like&comment the tasks completed by friends.
-
+Calendar Page:
+1. The user can monitor their activity during the month on this screen.
+2. The colors of the boxes change from light to dark according to the user's activity.
+3. User can track changes in tasks and projects on this screen.
+4. The user can follow the activity status of other friends in the same project or different projects.
 ## Architecture
 We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
 
