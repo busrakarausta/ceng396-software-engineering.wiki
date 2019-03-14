@@ -8,7 +8,7 @@
 * [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki#use-cases)
 * [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki#architecture)
 ## Vision Statement
-The goal of our project is for everyone to manage their neccessary tasks step by step with or without their friends and team. Users have a seed from begginning of the task and this seed become a tree at the end of the task. This process aims to control users if they missed a step while that task. Also a friend of user can approve the steps if that steps are complited or not, in condition they allow to see. When a task is complited, the tree of the task is going to added into forest ,it doesn't matter whole task is complited with success or not. All trees are eventually goes to the forest and users can see their successes.
+The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. 
 ## Feature List
 The core feature of our project is for user to organize their tasks.
 * Add task 
