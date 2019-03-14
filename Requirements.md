@@ -1,7 +1,7 @@
 
 ### Group Members Büşra KARAUSTA, Elif SOLMAZ, Merve DADAŞ
 ## Table of Contents
-* [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki#vision-statement)
+* [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#vision-statement)
 * [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki#feature-list)
 * [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki#domain-analysis)
 * [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki#ui-sketches)
