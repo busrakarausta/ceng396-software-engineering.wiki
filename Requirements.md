@@ -12,9 +12,9 @@ The goal of our project is for everyone to manage their neccessary projects step
 ## Feature List
 The core feature of our project is for user to organize their tasks.
 * Add/Delete/Edit Project
-* Discover 
-When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the 
-  user. The discover page consists of the own tasks and the work of the members of the project carried out together.
+###  Discover
+*When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the 
+user. The discover page consists of the own tasks and the work of the members of the project carried out together.
 * Project Description
 * Add Due Dates 
 * Add subtask under main project 
