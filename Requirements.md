@@ -27,7 +27,7 @@ The core feature of our project is for user to organize their tasks.
 * * Score Table (optional)
 * * Add image their task(optional)
 ## Domain Analysis
-![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54072249-61300300-4289-11e9-9a46-5b11220cc2ee.png)
+![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 ## UI Sketches 
 ## Use Cases
 Splash Page:
