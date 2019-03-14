@@ -27,6 +27,7 @@ The user is notified by push notifications.
 * Reminders
 * Push Notification
 * Ios/Android mobile devices
+* Add photos from project
 * Comments and like project or Subtask(Optional)
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
