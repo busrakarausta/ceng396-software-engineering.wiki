@@ -3,8 +3,8 @@
 ## Table of Contents
 * [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#vision-statement)
 * [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#feature-list)
-* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Use-Case-Diagram)
 * [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#domain-analysis)
+* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Use-Case-Diagram)
 * [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#ui-sketches)
 * [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#use-cases)
 * [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#architecture)
