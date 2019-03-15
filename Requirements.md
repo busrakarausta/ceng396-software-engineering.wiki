@@ -77,7 +77,7 @@ We are going to design this app both IOS and Android mobile devices. So we are u
 ## Design
 * Figma
 ## Frontend
-* [React Native](https://facebook.github.io/react-native/)
+* [React Native](https://gitlab.com/karaustabusra/egap)
 ## Backend
 * [Node.js](https://nodejs.org/en/about/)
 * [Express.js](https://expressjs.com/)
