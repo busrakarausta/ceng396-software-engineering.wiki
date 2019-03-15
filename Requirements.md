@@ -31,6 +31,9 @@ The user is notified by push notifications.
 * Comments and like project or Subtask(Optional)
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
+## UML Use Case Diagram
+![UML Use Case Diagram](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/Manas%20Use%20Case%20Diagram.png)
+
 ## UI Sketches 
 ![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/UI1.png)
 ![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/UI2.png)
