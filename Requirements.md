@@ -41,7 +41,7 @@ The user is notified by push notifications.
 ![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/UI3.png)
 
 ## Use Cases
-Splash Page:
+**Splash Page:**
 1. When the user wants to click on the application icon and open the application, the splash screen appears.
 2. On this screen, the application icon is displayed to the user while waiting for the application to be installed depending on the internet speed.
 
