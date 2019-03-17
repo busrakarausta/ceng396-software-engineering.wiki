@@ -45,28 +45,28 @@ The user is notified by push notifications.
 1. When the user wants to click on the application icon and open the application, the splash screen appears.
 2. On this screen, the application icon is displayed to the user while waiting for the application to be installed depending on the internet speed.
 
-Welcome page:
+**Welcome Page:**
 1. User choose the Login or Signup option.
 2. The user clicks on the option how wishes to continue.
 
-Signup:
+**Signup Page:**
 1. User's fill the name & surname, username, password, and password validation boxes.
 2. The user fills boxes completely and register to the application.
 
-Login:
+**Login Page:**
 1. The user enters the application with the user name and password that the user has previously registered.
 
-Discover page:
+**Discover Page:**
 1. When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. 
 2.The discover page consists of the own tasks and the work of the members of the project carried out together.
 3. On this screen user can follow all the in-project actions.
 
-Create New Task:
+**Create New Task Page:**
 1. On this screen the user must fill in some boxes to create a task. 
 2. The form that needs to be filled includes the task name, task description, the due date and time that the task considers to be completed. The user can add photos to the task and create memories if user wants to.
 4. User can add, delete and edit new tasks in the enrolled project.
 
-Calendar Page:
+**Calendar Page:**
 1. The user can monitor their activity during the month on this screen.
 2. The colors of the boxes change from light to dark according to the user's activity.
 3. User can track changes in tasks and projects on this screen.
