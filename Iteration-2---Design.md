@@ -2,16 +2,17 @@
 ### Group Members<br/> 
 #### Büşra KARAUSTA 201511037<br/> Elif SOLMAZ 201511053<br/> Merve DADAŞ 201511016
 ## Table of Contents
-* [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#vision-statement)
-* [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#feature-list)
-* [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#domain-analysis)
-* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Use-Case-Diagram)
-* [UML Class Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Class-Diagram)
-* [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#ui-sketches)
-* [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#use-cases)
-* [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#architecture)
+* [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#vision-statement)
+* [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#feature-list)
+* [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#domain-analysis)
+* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#uml-use-case-diagram)
+* [UML Class Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#uml-class-diagram)
+* [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#ui-sketches)
+* [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#use-cases)
+* [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-2---Design#architecture)
 ## Vision Statement
-The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. 
+The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification.
+ 
 ## Feature List
 The core feature of our project is for user to organize their tasks.
 * Add/Delete/Edit Project
@@ -25,14 +26,19 @@ user. The discover page consists of the own tasks and the work of the members of
 * Scheduling <br/>
 The user is notified by push notifications.
 * Calender 
-* Repeat Task(Daily, weekly, monthly, yearly)
+* Repeat Task(Daily, weekly, monthly, yearly) <br/>
+User can customize tasks for a long time and daily/weekly/monthly/yearly.
 * Reminders
-* Push Notification
+* Push Notification <br/>
+User will be notified by push notifications when the due date is approached for the project or tasks.
 * Ios/Android mobile devices
-* Add photos from project(optional)
-* Comments and like project or Subtask(Optional)
+* Add profile photo and photos from project(optional)
+* Comments and like project or Subtask(Optional) <br/>
+Tasks or projects will be able to receive comments and likes.
+
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
+
 ## UML Use Case Diagram
 ![UML Use Case Diagram](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/Manas%20Use%20Case%20Diagram.png)
 
