@@ -82,7 +82,7 @@ Tasks or projects will be able to receive comments and likes.
 3. User can track changes in tasks and projects on this screen.
 4. The user can follow the activity status of other friends in the same project or different projects.
 ## Architecture
-We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
+We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework in frontend. We will also use Node.js, Express.js, MongoDB in backend.
 
 ## Design
 * Figma
