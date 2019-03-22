@@ -6,7 +6,7 @@
 * [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#feature-list)
 * [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#domain-analysis)
 * [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Use-Case-Diagram)
-* [UML Class Diagram] (https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Class-Diagram)
+* [UML Class Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Class-Diagram)
 * [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#ui-sketches)
 * [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#use-cases)
 * [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#architecture)
