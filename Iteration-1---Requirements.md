@@ -4,11 +4,11 @@
 ## Table of Contents
 * [Vision Statement](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#vision-statement)
 * [Feature List](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#feature-list)
-* [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#domain-analysis)
-* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#UML-Use-Case-Diagram)
-* [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#ui-sketches)
-* [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#use-cases)
-* [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Requirements#architecture)
+* [Domain Analysis](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#domain-analysis)
+* [UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#uml-use-case-diagram)
+* [UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#ui-sketches)
+* [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#use-cases)
+* [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#architecture)
 ## Vision Statement
 The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. 
 ## Feature List
