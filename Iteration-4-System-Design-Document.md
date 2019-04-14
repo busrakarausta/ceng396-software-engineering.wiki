@@ -1,9 +1,9 @@
 ## Table of Contents
-* [1. Introduction](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#1-introduction)
-* [2. Current Software Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#2-current-software-architecture)
-* [3. Proposed Software Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#3-proposed-software-architecture)
-* [4. Subsystem Services](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#4-subsystem-services)
-* [Glossary](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#Glossary)
+[1. Introduction](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#1-introduction) <br>
+[2. Current Software Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#2-current-software-architecture) <br>
+[3. Proposed Software Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#3-proposed-software-architecture) <br>
+[4. Subsystem Services](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#4-subsystem-services) <br>
+[Glossary](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#Glossary) <br>
 
 ## 1. Introduction
 * Purpose of the system
