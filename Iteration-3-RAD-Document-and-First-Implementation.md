@@ -21,6 +21,7 @@ The purpose of the project is to enable everyone to manage their own business. I
 * **Tasks** - The name of the page of showing daily and upcoming projects or tasks. <br/>
 * **Calendar** - The name of the page in which the user can monitor their activities within the month.
 ### 1.5 References
+[Scrum](https://resources.collab.net/agile-101/what-is-scrum)
 ### 1.6 Overview
 * This application helps people for manage their projects and daily tasks.
 * An easy-to-use user interface design has been developing for everyone.
@@ -60,6 +61,7 @@ The packages we use are in Visual Studio Code, React Native and MongoDB.
 MANAS will be active after taking the copyright. <br/> <br/> 
 ### System Models 
 * Scenarios
+First, the user registers to the MANAS. Creates the user profile and is ready to use the MANAS. The user can edit his / her profile at a later time. The user creates the project and saves the project's information to the application, such as the definition, deadline. This user, which we call the project manager, can add another user to his/her project and more than one person can process on the same project. The added project member(Contributor) can add, edit or delete subtasks in the project. As with the deadline for submission, the tasks have a deadline and the user will be notified by push notification before the deadline. Each user has his / her own discover page. There you can see, like or comment(optional) on the actions of the project members. At the same time, each user will have pages where he / she can see their current work, their finished work or their upcoming work. The user can access all these pages from his / her profile and homepage.
 * Use Case Model
 ![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/Manas%20Use%20Case%20Diagram.png)
 * Object Model
@@ -67,4 +69,11 @@ MANAS will be active after taking the copyright. <br/> <br/>
 * Dynamic Model
 * User interface—navigational paths and screen mock-ups
 ## 4. Glossary
+**Project Manager** - person who created the project and added a member. <br/>
+**Project Contributor** - person later included in the project by project manager. <br/>
+**Discover** - personal page showing the work of the people involved in the project. <br/>
+**Doing** - The page showing the tasks and projects that are under construction. <br/>
+**Closed** - The page showing the tasks and projects that are finished. <br/>
+**Scrum** - Scrum is an agile project management methodology or framework used primarily for software development projects with the goal of delivering new software capability every 2-4 weeks. It is one of the approaches that influenced the Agile Manifesto, which articulates a set of values and principles to guide decisions on how to develop higher-quality software faster.
+
 
