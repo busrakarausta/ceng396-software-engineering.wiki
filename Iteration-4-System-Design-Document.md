@@ -6,21 +6,47 @@
 [Glossary](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#Glossary) <br>
 
 ## 1. Introduction
-* Purpose of the system
+### Purpose of the system
 The main purpose of your application is to manage projects step by step. The application allows one or more people to work together. With the help of the the application, the progress of the project can be observed and contribute to the project by the project team. The application can also be used individually. The user can also use our application to organize their daily work.
-* Design goals
-* Definitions, acronyms, and abbreviations
-* References
-* Overview
+### Design goals
+#### Usability 
+* MANAS can be use mobile platform Android/IOS. 
+* MANAS has usable and simple UI Design.
+* There will be "about" and "help" sections in the MANAS. These sections will contain information about the application and a hint of how to use it.
+#### Reliability
+* The MANAS codes will be continuously tested during the development phase.
+* When the project is completed, it will be tested by people with IOS and Android.
+#### Performance
+* Projects or tasks information will be be constantly up to date by the MANAS.
+* User can easily and smoothly change the their project and tasks.
+#### Supportability
+* MANAS must be run Android and IOS.
+* A change made by the developers in the MANAS will be immediately notified to the users.
+* Errors seen in the MANAS can be reported as a report to the developers.
+#### Implementation
+* MANAS will be implemented in Javascript.
+### Definitions, acronyms, and abbreviations
+* **Sign Up** - User register a system with two verification. <br/>
+* **Login** - User logs into the Manas Application. <br/>
+* **Discover** - When the project is edited or any changes are, will be show in this page and user can see. Every discover page specific to the user. <br/>
+* **Doing** - The name of the page that the idefiniton of unfinished and ongoing projects is received. <br/>
+* **Closed** - The name of the page of finished projects. <br/>
+* **Tasks** - The name of the page of showing daily and upcoming projects or tasks. <br/>
+* **Calendar** - The name of the page in which the user can monitor their activities within the month.
+### References
+[Scrum](https://resources.collab.net/agile-101/what-is-scrum)
+### Overview
+* This application helps people for manage their projects and daily tasks.
+* An easy-to-use user interface design has been developing for everyone.
 ## 2. Current Software Architecture
 ## 3. Proposed Software Architecture
-* Overview
-* Subsystem decomposition
-* Hardware/software mapping
-* Persistent data management
-* Access control and security
-* Global software control
-* Boundary conditions
+### Overview
+### Subsystem decomposition
+### Hardware/software mapping
+### Persistent data management
+### Access control and security
+### Global software control
+### Boundary conditions
 ## 4. Subsystem Services
 ## Glossary
 **Project Manager** - person who created the project and added a member. <br/>
