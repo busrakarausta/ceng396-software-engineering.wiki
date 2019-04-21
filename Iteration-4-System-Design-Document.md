@@ -41,6 +41,8 @@ The main purpose of your application is to manage projects step by step. The app
 ## 2. Current Software Architecture
 ## 3. Proposed Software Architecture
 ### Overview
+This section describes the requirements of the distinct proposed software architecture.
+
 ### Subsystem decomposition
 ### Hardware/software mapping
 ### Persistent data management
