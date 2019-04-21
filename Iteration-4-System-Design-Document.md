@@ -73,12 +73,24 @@ This section describes the requirements of the distinct proposed software archit
 * There is no security problem in the MANAS mobile application. The user who opens the project manages the system as admin in the project and can add users to the project. Users who are not involved in the project cannot see the project and task details, they cannot comment and they cannot be included in the scrum system.
 
 #### Global software control
+* External control flow <br>
+Control flow is distributed within the application. This means that there is no central control instance. The services use asynchronous callbacks to communicate with each other.
+* Concurrent control <br>
+Failure of one model must not affect the application and the other models or views.
+* Internal control <br>
+Application uses synchronous callbacks for interprocess communication.
 #### Boundary conditions
 * One of the main proposals of boundary conditions is to describe how the whole system can be started. The server and the database should run at first because if a user wants to use the system, the user should log in the system and after that do what want to do.
 
 ## 4. Subsystem Services
-
-
+* #### Services of Mobile Application <br>
+The purpose of the Mobile Application is that provides the core functionalities for user inputs, management sevices etc.
+* #### Services of Network <br>
+The purpose of the Network is that provides the communication platform for the other subsystems. It is going to have role of bridge between application and the data management.
+* #### Services of User Interface <br>
+The purpose of the User Interface is that provides interaction with the user, by displaying information provided by other subsystems and by fetching user input and altering the data, if necessary. The User Interface Subsystem will provide a set of user-friendly interfaces, which will handle display and input of data in the process of interaction between the MANAS and end users.
+* #### Services of Data Storage <br>
+The purpose of the Storage is that provides a data storage.
 ## Glossary
 **Project Manager** - person who created the project and added a member. <br/>
 **Project Contributor** - person later included in the project by project manager. <br/>
