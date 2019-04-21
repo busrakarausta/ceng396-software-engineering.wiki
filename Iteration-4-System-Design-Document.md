@@ -39,6 +39,8 @@ The main purpose of your application is to manage projects step by step. The app
 * This application helps people for manage their projects and daily tasks.
 * An easy-to-use user interface design has been developing for everyone.
 ## 2. Current Software Architecture
+The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification.
+
 ## 3. Proposed Software Architecture
 ### Overview
 This section describes the requirements of the distinct proposed software architecture.
@@ -75,6 +77,7 @@ There is no security problem in the MANAS mobile application. The user who opens
 One of the main proposals of boundary conditions is to describe how the whole system can be started. The server and the database should run at first because if a user wants to use the system, the user should log in the system and after that do what want to do.
 
 ## 4. Subsystem Services
+
 ## Glossary
 **Project Manager** - person who created the project and added a member. <br/>
 **Project Contributor** - person later included in the project by project manager. <br/>
