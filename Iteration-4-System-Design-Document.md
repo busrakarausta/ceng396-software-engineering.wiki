@@ -61,17 +61,17 @@ It allows us to store tasks information,task detail and dates, users information
 Provides a session for users.
 
 
-### Donanım / yazılım haritalama
+#### Donanım / yazılım haritalama
 We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as framework. We are going to create backend with Node.js and Express.js . Database system will create with MongoDB.
 
-### Persistent data management
+#### Persistent data management
 The persistent data will be stored in the file system.
 
-### Access control and security
+#### Access control and security
 There is no security problem in the MANAS mobile application. The user who opens the project manages the system as admin in the project and can add users to the project. Users who are not involved in the project cannot see the project and task details, they cannot comment and they cannot be included in the scrum system.
 
-### Global software control
-### Boundary conditions
+#### Global software control
+#### Boundary conditions
 
 ## 4. Subsystem Services
 ## Glossary
