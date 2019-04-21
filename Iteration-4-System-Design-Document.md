@@ -72,6 +72,7 @@ There is no security problem in the MANAS mobile application. The user who opens
 
 #### Global software control
 #### Boundary conditions
+One of the main proposals of boundary conditions is to describe how the whole system can be started. The server and the database should run at first because if a user wants to use the system, the user should log in the system and after that do what want to do.
 
 ## 4. Subsystem Services
 ## Glossary
