@@ -40,24 +40,24 @@ The main purpose of your application is to manage projects step by step. The app
 * An easy-to-use user interface design has been developing for everyone.
 ## 2. Current Software Architecture
 ## 3. Proposed Software Architecture
-### Overview
+#### Overview
 This section describes the requirements of the distinct proposed software architecture.
 
-### Subsystem decomposition
+#### Subsystem decomposition
 
-### Mobile Application
+#### Mobile Application
 Provides the basic and necessary systems required by the system.
 
-### Network
+#### Network
 Provides communication platform for other subsystems. For example, who use the application can share their tasks and can see scrum comments.
 
-### User Interface
+#### User Interface
 We provide a graphical user interface. MANAS application have two interface, these are admin and user interface.
 
-### Data Storage
+#### Data Storage
 It allows us to store tasks information,task detail and dates, users information and tasks comments.
 
-### Session
+#### Session
 Provides a session for users.
 
 
@@ -72,6 +72,7 @@ There is no security problem in the MANAS mobile application. The user who opens
 
 ### Global software control
 ### Boundary conditions
+
 ## 4. Subsystem Services
 ## Glossary
 **Project Manager** - person who created the project and added a member. <br/>
