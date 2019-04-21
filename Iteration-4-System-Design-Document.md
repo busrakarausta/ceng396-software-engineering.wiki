@@ -49,20 +49,26 @@ This section describes the requirements of the distinct proposed software archit
 Provides the basic and necessary systems required by the system.
 
 #### Network
-
 Provides communication platform for other subsystems. For example, who use the application can share their tasks and can see scrum comments.
 
 #### User Interface
-
 We provide a graphical user interface. MANAS application have two interface, these are admin and user interface.
 
 #### Data Storage
-
 It allows us to store tasks information,task detail and dates, users information and tasks comments.
 
 #### Session
-
 Provides a session for users.
+
+
+#### iii. Donanım / yazılım haritalama
+We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as framework. We are going to create backend with Node.js and Express.js . Database system will create with MongoDB.
+
+#### iv. Persistent data management
+The persistent data will be stored in the file system.
+
+#### v. Access control and security
+There is no security problem in the MANAS mobile application. The user who opens the project manages the system as admin in the project and can add users to the project. Users who are not involved in the project cannot see the project and task details, they cannot comment and they cannot be included in the scrum system.
 
 
 ### Hardware/software mapping
