@@ -40,15 +40,15 @@ Tasks or projects will be able to receive comments and likes.
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 
 ## UML Use Case Diagram
-![UML Use Case Diagram](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/Manas%20Use%20Case%20Diagram.png)
+![UML Use Case Diagram](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/Manas%20Use%20Case%20Diagram.png)
 
 ## UML Class Diagram 
-![UML Class Diagram](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/ManasUmlClass.jpeg?raw=true)
+![UML Class Diagram](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/ManasUmlClass.jpeg)
 
 ## UI Sketches 
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/UI1.png)
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/UI2.png)
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/UI3.png)
+![UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI1.png)
+![UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI2.png)
+![UI Sketches](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI3.png)
 
 ## Use Cases
 **Splash Page:**
