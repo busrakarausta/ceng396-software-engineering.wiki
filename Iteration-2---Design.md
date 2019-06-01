@@ -36,7 +36,13 @@ When the project is edited or any changes are, will be show at discover page. Ea
 ## UML Class Diagram 
 ![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/classdiagram_final.png)
 
-## UI Sketches 
+## UI Designs 
+
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI-1.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI-2.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI3.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI4.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI5.png)
 
 
 ## Use Cases
