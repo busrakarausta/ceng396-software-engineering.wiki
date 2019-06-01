@@ -29,8 +29,9 @@ When the project is edited or any changes are, will be show at discover page. Ea
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 ## UML Use Case Diagram
-
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/use%20case%20model%20final%20project.png)
 ## UI Sketches 
+
 
 ## Use Cases
 ### **Signup Page**
