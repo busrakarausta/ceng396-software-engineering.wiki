@@ -78,6 +78,13 @@ First, the user registers to the MANAS. Creates the user profile and is ready to
 ![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/manas_SequenceDiagram.jpeg)
 * **User interface—navigational paths and screen mock-ups** <br>
 Register -> Login -> Home -> CreateProject -> CreateTask -> ProjectDetail -> DiscoverScreen -> DoingScreen -> DoneScreen -> TasksScreen -> UserProfile -> Home -> (In Drawer) Settings -> LogOut
+
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI-1.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI-2.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI3.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI4.png)
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/UI5.png)
+
 ## 4. Glossary
 **Project Manager** - person who created the project and added a member. <br/>
 **Project Contributor** - person later included in the project by project manager. <br/>
