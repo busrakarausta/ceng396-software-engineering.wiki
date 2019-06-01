@@ -10,67 +10,68 @@
 * [Use Cases](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#use-cases)
 * [Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-1---Requirements#architecture)
 ## Vision Statement
-The goal of our project is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit and comment. This process aims to control users if they missed a step while that task. Also a member of team can see the steps if that steps are complited or not. When a task is complited, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. 
+The goal of MANAS is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit, like and comment. This process aims to control users if they missed a step while that task.  Also a member of team can see the steps if that steps are completed or not. When a task is completed, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. MANAS also aims to allow users to easily adapt to the rapid changes in the project.
 ## Feature List
-The core feature of our project is for user to organize their tasks.
-* Add/Delete/Edit Project
-* Discover<br/>
-When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the 
-user. The discover page consists of the own tasks and the work of the members of the project carried out together.
+The core feature of our project is for user to organize their projects and tasks.
+* Add/Delete Project or task
+* Discover
+When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. The discover page consists of the own tasks and the work of the members of the project carried out together.
 * Project Description
-* Add Due Dates 
-* Add subtask under main project 
-* Add group member in project or own project
-* Scheduling <br/>
-The user is notified by push notifications.
-* Calender 
-* Repeat Task(Daily, weekly, monthly, yearly)
-* Reminders
-* Push Notification
+* Task Description
+* Add Due Dates projects and tasks
+* Add subtask under the main project
+* Add project member in project or own project
 * Ios/Android mobile devices
-* Add photos from project(optional)
+* Add photos from project(Optional)
 * Comments and like project or Subtask(Optional)
+* Edit Projects and Tasks(Optional)
+
 ## Domain Analysis
 ![Domain Analysis ](https://user-images.githubusercontent.com/33478107/54369595-409bea80-4687-11e9-9eea-b1b8e5434800.png)
 ## UML Use Case Diagram
-![UML Use Case Diagram](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/images/Manas%20Use%20Case%20Diagram.png)
 
 ## UI Sketches 
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/images/UI1.png)
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/images/UI2.png)
-![UI Sketches](https://raw.githubusercontent.com/busrakarausta/ceng396-software-engineering/dev/assets/images/UI3.png)
 
 ## Use Cases
-**Splash Page:**
-1. When the user wants to click on the application icon and open the application, the splash screen appears.
-2. On this screen, the application icon is displayed to the user while waiting for the application to be installed depending on the internet speed.
+### **Signup Page**
+1.	User's fill the username, password, and password validation boxes.
+2.	The user fills boxes completely and register to the application. 
+### **Login Page**
+1.	The user enters the application with the username and password that the user has previously registered.
+### **Discover Page**
+1.	When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. The discover page consists of the own tasks and the work of the members of the project carried out together.
+2.	On this screen user can follow all the in project actions.
 
-**Welcome Page:**
-1. User choose the Login or Signup option.
-2. The user clicks on the option how wishes to continue.
+###  **Create New Project Page**
+1.	On this screen the user must fill in some boxes to create a project.
+2.	The form that needs to be filled includes the project name, project description, prohect manager, project participant and due date and time that the task considers to be completed. The user can create and delete new projects.
+### **Create New Task Page**
+1.	On this screen the user must fill in some boxes to create a task.
+2.	The form that needs to be filled includes the task description, the due date and time that the task considers to be completed. The user can create add and delete new tasks in the enrolled project.
+### **Task Screen**
+1.	User can follow ‘to do’,’in progress’ and ‘completed’ tasks.
+### **To Do Screen**
+1.	Keeps a list of tasks to be performed and their duedates.
+### **In Progress Screen**
+1.	Keeps a list of tasks to in progress and their duedates.
+### **Completed Screen**
+1.	Keeps a list of tasks to be completed and their duedates.
+### **Done Screen**
+1.	Keeps a list of projects to be done and their day of completion.
+### **Doing Screen**
+1.	Keeps a list of projects to be doing and their duedates.
+### **Project Detail Screen**
+1.	It contains Project name, Project description,Project duedate in addition tasks screen.
+###  **Edit Project Screen**
+1.	Edited Project without Project manager and Project participant section.
+### **Edit Task Screen**
+1.	Edited Task description and task duedates.
+###  **Settings**
+1.	Notification open/closed.
+2.	Logout
+### **User Profile**
+1.	User can see username, user photo and user’ friends.
 
-**Signup Page:**
-1. User's fill the name & surname, username, password, and password validation boxes.
-2. The user fills boxes completely and register to the application.
-
-**Login Page:**
-1. The user enters the application with the user name and password that the user has previously registered.
-
-**Discover Page:**
-1. When the project is edited or any changes are, will be show at discover page. Each discovery page is specific to the user. 
-2.The discover page consists of the own tasks and the work of the members of the project carried out together.
-3. On this screen user can follow all the in-project actions.
-
-**Create New Task Page:**
-1. On this screen the user must fill in some boxes to create a task. 
-2. The form that needs to be filled includes the task name, task description, the due date and time that the task considers to be completed. The user can add photos to the task and create memories if user wants to.
-4. User can add, delete and edit new tasks in the enrolled project.
-
-**Calendar Page:**
-1. The user can monitor their activity during the month on this screen.
-2. The colors of the boxes change from light to dark according to the user's activity.
-3. User can track changes in tasks and projects on this screen.
-4. The user can follow the activity status of other friends in the same project or different projects.
 ## Architecture
 We are going to design this app both IOS and Android mobile devices. So we are using React Native cross platform as  framework. 
 
