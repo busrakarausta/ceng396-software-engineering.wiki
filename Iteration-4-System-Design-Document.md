@@ -1,3 +1,5 @@
+### Group Members<br/> 
+#### Büşra KARAUSTA 201511037<br/> Elif SOLMAZ 201511053<br/> Merve DADAŞ 201511016
 ## Table of Contents
 [1. Introduction](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#1-introduction) <br>
 [2. Current Software Architecture](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#2-current-software-architecture) <br>
@@ -6,6 +8,7 @@
 [Glossary](https://github.com/busrakarausta/ceng396-software-engineering/wiki/Iteration-4-System-Design-Document#Glossary) <br>
 
 ## 1. Introduction
+The goal of MANAS is for everyone to manage their neccessary projects step by step with or without their friends and team. Users have a platform that they can add, delete, edit, like and comment. This process aims to control users if they missed a step while that task.  Also a member of team can see the steps if that steps are completed or not. When a task is completed, all team members including the user will be notificated by application and also these steps will be shown on Discover page of the app. Management of the tasks and control the steps will be easier with notification. MANAS also aims to allow users to easily adapt to the rapid changes in the project.
 ### Purpose of the system
 The main purpose of your application is to manage projects step by step. The application allows one or more people to work together. With the help of the the application, the progress of the project can be observed and contribute to the project by the project team. The application can also be used individually. The user can also use our application to organize their daily work.
 ### Design goals
@@ -30,7 +33,7 @@ The main purpose of your application is to manage projects step by step. The app
 * **Login** - User logs into the Manas Application. <br/>
 * **Discover** - When the project is edited or any changes are, will be show in this page and user can see. Every discover page specific to the user. <br/>
 * **Doing** - The name of the page that the idefiniton of unfinished and ongoing projects is received. <br/>
-* **Closed** - The name of the page of finished projects. <br/>
+* **Done** - The name of the page of finished projects. <br/>
 * **Tasks** - The name of the page of showing daily and upcoming projects or tasks. <br/>
 * **Calendar** - The name of the page in which the user can monitor their activities within the month.
 ### References
@@ -46,6 +49,12 @@ The goal of our project is for everyone to manage their neccessary projects step
 This section describes the requirements of the distinct proposed software architecture.
 
 ### Subsystem decomposition
+* We divided the MANAS project subsystem into two packages, frontend and backend.
+* We have developed user interface in frontend. This refers to everything the user can see.
+* In backend part we had developed how the app works, updates and changes. 
+This section also refers to everything the user cannot see in the application, such as databases and servers.
+
+![](https://github.com/busrakarausta/ceng396-software-engineering/blob/dev/assets/images/subsystem.png)
 
 #### Mobile Application
 * Provides the basic and necessary systems required by the system.
@@ -96,5 +105,5 @@ The purpose of the Storage is that provides a data storage.
 **Project Contributor** - person later included in the project by project manager. <br/>
 **Discover** - personal page showing the work of the people involved in the project. <br/>
 **Doing** - The page showing the tasks and projects that are under construction. <br/>
-**Closed** - The page showing the tasks and projects that are finished. <br/>
+**Done** - The page showing the tasks and projects that are finished. <br/>
 **Scrum** - Scrum is an agile project management methodology or framework used primarily for software development projects with the goal of delivering new software capability every 2-4 weeks. It is one of the approaches that influenced the Agile Manifesto, which articulates a set of values and principles to guide decisions on how to develop higher-quality software faster.
